@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>HOME PAGE</h1>
+        <br>
+        <a href="{% url 'main' %}">Main</a>
+        <br>
+        <a href="{% url 'response' 1 %}">r1</a>
+        <a href="{% url 'response' num=2 %}">r2</a>
+        <a href="{% url 'any' 'hello' %}">r3</a>
+    </center>
+</body>
+</html>

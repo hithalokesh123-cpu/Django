@@ -19,3 +19,6 @@ def s2(request):
 
 def d3(request):
     return HttpResponse('this is the last view function')
+
+
+
