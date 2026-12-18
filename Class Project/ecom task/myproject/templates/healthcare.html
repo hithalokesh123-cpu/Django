@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Healthcare page</h1>
+         <a href="{% url 'home' %}">Back to Home page</a>
+        <h2>sub categories</h2>
+        <a href="{% url 'healthcare' 'skin-care' %}">skin-care</a>
+        <a href="{% url 'healthcare' 'medicine' %}">medicines</a>
+        <a href="{% url 'healthcare' 'tablets' %}">tablets</a>
+       
+    </center>
+</body>
+</html>
