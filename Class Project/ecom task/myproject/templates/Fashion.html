@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Fashion page</h1>
+         <a href="{% url 'home' %}">Back to Home page</a>
+        <h2>sub categories</h2>
+        <a href="{% url 'Fashion' 'mens' %}">men's</a>
+        <a href="{% url 'Fashion' 'womens' %}">women's</a>
+        <a href="{% url 'Fashion' 'kids' %}">kids</a>
+       
+    </center>
+</body>
+</html>
