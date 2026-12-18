@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,10 +6,83 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+ <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            background-color: bisque;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            width: 300px;
+            background-color: azure;
+            padding: 8px;
+            border-radius: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .carding {
+            width: 288px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #333;
+            font-size: 16px;
+        }
+
+        .card h4 {
+            color: green;
+            margin: 5px;
+        }
+
+        .card p {
+            font-size: 13px;
+        }
+        a{
+            margin-left: 1044px;
+        }
+    </style>
 <body>
     <center>
-        <a href="{% url 'healthcare' 'none' %}"> go back to Fashion page</a>
+        <a href="{% url 'healthcare' 'none' %}"> go back to healthcare page</a>
         <h1>Medicines page</h1>
     </center>
+    <div class="container">
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/med1.jpeg' %}">
+            <h3>Vicks Cough Syrup Dry</h3>
+            <p>syrup</p>
+            <h4>Rs.109</h4>
+        </div>
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/med2.webp' %}">
+            <h3>Amruth Noni</h3>
+            <p>pain oil</p>
+            <h4>Rs.244</h4>
+        </div>
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/med3.jpeg' %}">
+            <h3>Ascoril LD </h3>
+            <p>Cough Syrup (100 ml)</p>
+            <h4>Rs.399</h4>
+        </div>
+
 </body>
 </html>

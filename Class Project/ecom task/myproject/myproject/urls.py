@@ -22,5 +22,8 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('',home,name="home"),
     path('Fashion/<str:c>',Fashion,name='Fashion'),
-    path('healthcare/<str:h>',healthcare,name='healthcare')
+    path('healthcare/<str:h>',healthcare,name='healthcare'),
+    path('Accessories/<str:a>',Accessories,name='Accessories'),
+    path('footwear/<str:f>',footwear,name='footwear'),
+    path('electronics/<str:e>',electronics,name='electronics')
 ]

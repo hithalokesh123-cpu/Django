@@ -1,14 +1,87 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+     <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            background-color: bisque;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            width: 300px;
+            background-color: azure;
+            padding: 8px;
+            border-radius: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .carding {
+            width: 288px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #333;
+            font-size: 16px;
+        }
+
+        .card h4 {
+            color: green;
+            margin: 5px;
+        }
+
+        .card p {
+            font-size: 13px;
+        }
+        a{
+            margin-left: 1044px;
+        }
+    </style>
 </head>
 <body>
     <center>
-        <a href="{% url 'healthcare' 'none' %}"> go back to Fashion page</a>
+        <a href="{% url 'healthcare' 'none' %}"> go back healthcare to page</a>
         <h1>Skin-care page</h1>
     </center>
+    <div class="container">
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/sc1.jpeg' %}">
+            <h3>dpharmacy</h3>
+            <p>Skincare Ireland</p>
+            <h4>Rs.4999</h4>
+        </div>
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/sc2.jpeg' %}">
+            <h3>Ayurvedic product</h3>
+            <p>Beauty care</p>
+            <h4>Rs.7999</h4>
+        </div>
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/sc3.jpeg' %}">
+            <h3>Naturals</h3>
+            <p>Summer skincare product</p>
+            <h4>Rs.7999</h4>
+        </div>
 </body>
 </html>
