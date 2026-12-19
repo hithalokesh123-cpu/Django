@@ -1,14 +1,87 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+     <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            background-color: bisque;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            width: 300px;
+            background-color: azure;
+            padding: 8px;
+            border-radius: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .carding {
+            width: 288px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #333;
+            font-size: 16px;
+        }
+
+        .card h4 {
+            color: green;
+            margin: 5px;
+        }
+
+        .card p {
+            font-size: 13px;
+        }
+        a{
+            margin-left: 1030px;
+        }
+</style>
 </head>
 <body>
+     <a href="{% url 'footwear' 'none' %}"> go back to Footwear page</a>
      <center>
-        <a href="{% url 'footwear' 'none' %}"> go back to Footwear page</a>
-        <h1>Sandel's page</h1>
+        <h1>Sandel's Collection</h1>
     </center>
+    <div class="container">
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/sad1.webp' %}">
+            <h3>Zudio</h3>
+            <p>Ram Banarasi Sandel</p>
+            <h4>Rs.999</h4>
+        </div>
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/sad2.jpeg' %}">
+            <h3>Matchi</h3>
+            <p>Heel sandel for women</p>
+            <h4>Rs.499</h4>
+        </div>
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/sad3.jpeg' %}">
+            <h3>HM</h3>
+            <p>Leather sandel for men</p>
+            <h4>Rs.799</h4>
+        </div>
 </body>
 </html>

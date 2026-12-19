@@ -4,11 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+     h1{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-weight: 600;
+            font-size: 50px;
+             background-color: rgb(142, 142, 233);
+             color: aliceblue;
+        } 
+        h2{
+            font-size: 40px;
+           
+        }
+        a,img{
+          margin-right: 80px;
+          font-size: 30px;
+          font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        
+        }
+   </style>  
 </head>
 <body>
     <center>
         <h1>ECOM TASK</h1>
         <h2>Categories</h2>
+        <img src="https://prathaa.in/cdn/shop/files/beige-handloom-cotton-taana-baana-unisex-harem-pants-7301698.png?v=1796182746&width=2048" width=100px height=200px>
         <a href="{% url 'Fashion' 'None' %}">Fashion</a>
         <a href="{% url 'healthcare' 'none' %}">Healthcare</a>
         <a href="{% url 'Accessories' 'none' %}">Accessories</a>

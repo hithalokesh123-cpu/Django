@@ -1,14 +1,88 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            background-color: bisque;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            width: 300px;
+            background-color: azure;
+            padding: 8px;
+            border-radius: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .carding {
+            width: 288px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #333;
+            font-size: 16px;
+        }
+
+        .card h4 {
+            color: green;
+            margin: 5px;
+        }
+
+        .card p {
+            font-size: 13px;
+        }
+        a{
+            margin-left: 1030px;
+        }
+</style>
 </head>
 <body>
+    <a href="{% url 'electronics' 'none' %}"> go back to Electronics page</a>
     <center>
-        <a href="{% url 'electronics' 'none' %}"> go back to Electronics page</a>
         <h1>Laptop page</h1>
     </center>
+    <div class="container">
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/lap1.jpeg' %}">
+            <h3>Dell 15 Laptop</h3>
+            <p>Intel® Core™ Ultra 5 225H (up to 4.90 GHz speed, 14Core)</p>
+            <h4>Rs.99,999.00</h4>
+        </div>
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/lap2.jpg' %}">
+            <h3>HP Professional 15</h3>
+            <p>Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Intel UHD Graphics/Windows 11 Pro)</p>
+            <h4>Rs.59,750</h4>
+        </div>
+
+        <div class="card">
+            <img class="carding" src="{% static 'images/lap3.jpeg' %}">
+            <h3>MacBook Pro</h3>
+            <p>M6, M5 Pro and M5 Max are our most advanced chips ever built for a pro laptop</p>
+            <h4>Rs.37,483</h4>
+        </div>
+
 </body>
 </html>
