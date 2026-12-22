@@ -1,0 +1,13 @@
+{% extends 'main.html' %}
+
+{% block b1 %}
+<h1>HOMe page(child templates)</h1>
+<a href="{% url 't1' %}">t1</a>
+<a href="{% url 't1' %}">t2</a>
+<a href="{% url 'a1' %}">a1</a>
+<a href="{% url 'a2' %}">a2</a>
+{% endblock %}
+
+{% block b2 %}
+<h2>THis is block 2</h2>
+{% endblock %}
