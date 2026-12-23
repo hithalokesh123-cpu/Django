@@ -9,3 +9,6 @@ def t1(req):
 
 def t2(req):
     return render(req,'t2.html')
+
+def t3(req):
+    return render(req,'t3.html')
