@@ -3,6 +3,7 @@
     padding:0px;
     box-sizing: border-box;
 }
+
 nav{
     height:10vh;
     background-color: rgb(24, 53, 21);
@@ -22,10 +23,11 @@ nav{
 .links{
     display:flex;
     justify-content: space-around;
-    gap:30px;
+    gap:50px;
     a{
         color:aliceblue;
         text-decoration:none;
+        font-size: larger;
         
     }
 }

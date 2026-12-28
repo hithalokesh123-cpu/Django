@@ -1,0 +1,21 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block b1 %}
+<h1>Categories</h1>
+<a href="{% url 'category' 'historical' %}"><b>Histroical</b></a>
+<a href="{% url 'category' 'hill station' %}"><b>Hill Station</b></a>
+<a href="{% url 'category' 'beach' %}"><b>Beach</b></a><br><br>
+<h2>{{p}} Places</h2>
+{% for i in place %}
+<img src="{% static i.image %}" width="400">
+<h3>Name:{{i.name}}</h2>
+<h3>Description:{{i.description}}</h3>
+<h3>State:{{i.state}}</h3>
+<br><br>
+
+{% empty %}
+<h3>place not found !!!</h3>
+
+{% endfor %}
+{% endblock %}

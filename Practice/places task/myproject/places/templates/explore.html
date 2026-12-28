@@ -1,0 +1,17 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block b1 %}
+<h1>Explore Places</h1>
+{% for i in place %}
+<img src="{% static i.image %}" width="200">
+<h3>Name:{{i.name}}</h2>
+<h3>Description:{{i.description}}</h3>
+<h3>State:{{i.state}}</h3>
+<a href="{% url 'view_details' i.id %}">View Details</a><br><br>
+
+{% empty %}
+<h3>place not found !!!</h3>
+
+{% endfor %}
+{% endblock %}

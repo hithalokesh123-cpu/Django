@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url("https://static.vecteezy.com/system/resources/previews/071/805/365/large_2x/nature-background-nature-wallpaper-rustic-wooden-table-in-foreground-with-lush-green-leaves-and-soft-bokeh-background-free-photo.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+           
+        }
+        .container{
+            height:700px;
+            width:70vw;
+            display:flex;
+            flex-direction: column;
+            margin-left:150px;
+            margin-top: 128px;
+            align-content: center;
+        }
+        h1{
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 50px;
+            margin-top: 50px;
+        }
+        p{
+            font-style: italic;
+            font-size: 20px;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <center>
+         <a href="{% url 'home' %}">back to Home</a>
+        <h1>About</h1>
+        <div class="container">
+        <p>Nature offers many breathtaking places, and a quiet mountain valley is one of the most enchanting. 
+            Surrounded by snow-capped peaks, lush green forests, and blooming meadows, the valley feels peaceful and pure. 
+            Crystal-clear streams, chirping birds, and a cool breeze create a soothing atmosphere away from city noise. 
+            From golden sunrises to starry night skies, spending time in such serene natural beauty refreshes the mind, brings deep joy, and reminds us to protect our environment.</p>
+        <p>A quiet mountain valley filled with lush forests, clear streams, and snow-capped peaks offers a peaceful escape from noisy city life. Spending time in this serene natural beauty refreshes the mind, brings joy, and reminds us to protect our environment.</p>
+    </div>
+    </center>
+
+</body>
+</html>
