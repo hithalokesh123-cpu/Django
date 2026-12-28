@@ -1,0 +1,13 @@
+{% extends 'main.html' %}
+{% load static %} 
+
+{% block b1 %}
+<h2>View details page</h2>
+{% for i in movie %}
+<img src="{% static i.image %}" alt="" width="200">
+<h3>Name:{{i.name}}</h3>
+<h3>Rating:{{i.rating}}</h3>
+<h3>Release{{i.release}}</h3>
+<h3>Genre:{{i.genre}}</h3>
+{% endfor %}
+{% endblock %}

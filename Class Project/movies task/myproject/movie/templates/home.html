@@ -1,0 +1,15 @@
+{% extends 'main.html' %}
+{% load static %} 
+
+{% block b1 %}
+<h1>Home page</h1>
+<h2>Top movies</h2>
+{% for i in movies %}
+<img src="{% static i.image %}" alt="" width="200">
+<h4>Name:{{i.name}}</h4>
+<h4>Rating:{{i.rating}}</h4>
+<a href="{% url 'view_details' i.id %}">View Details</a><br><br>
+{% empty %}
+<h2>No movie found</h2>
+{% endfor %}
+{% endblock %}
